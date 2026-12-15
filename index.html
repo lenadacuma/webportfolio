@@ -1,0 +1,1037 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lenalyn M. Dacuma | Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Lenalyn M. Dacuma, fourth-year Computer Technology student at Bulacan State University exploring web development, UI/UX design, and application development."
+    />
+    <meta property="og:title" content="Lenalyn M. Dacuma | Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal portfolio of Lenalyn M. Dacuma, fourth-year Computer Technology student at Bulacan State University exploring web development, UI/UX design, and application development."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body id="top">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container">
+        <div class="header-inner">
+          <a class="brand" href="#top" aria-label="Lenalyn M. Dacuma home">
+            <span aria-hidden="true">❀</span> LENA
+          </a>
+
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="nav-toggle-label">Menu</span>
+            <svg
+              class="nav-toggle-icon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="square"
+              aria-hidden="true"
+            >
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+
+          <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+            <ul class="nav-list">
+              <li><a class="nav-link" href="#about" data-nav="about">About</a></li>
+              <li><a class="nav-link" href="#skills" data-nav="skills">Skills</a></li>
+              <li><a class="nav-link" href="#projects" data-nav="projects">Projects</a></li>
+              <li><a class="nav-link" href="#designs" data-nav="designs">Designs</a></li>
+              <li><a class="nav-link" href="#experience" data-nav="experience">Experience</a></li>
+              <li><a class="nav-link" href="#contact" data-nav="contact">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- A. HOME / HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <figure class="frame-wrap hero-animate" data-delay="0">
+            <div class="frame">
+              <img
+                src="/assets/img/profile.jpg"
+                alt="Portrait of Lenalyn M. Dacuma"
+                width="360"
+                height="450"
+                referrerpolicy="no-referrer"
+              />
+              <div class="img-fallback" aria-hidden="true">
+                <span class="img-fallback-title">Lenalyn M. Dacuma</span>
+                <span class="img-fallback-sub">Portrait</span>
+              </div>
+              <i class="handle tl" aria-hidden="true"></i>
+              <i class="handle tr" aria-hidden="true"></i>
+              <i class="handle bl" aria-hidden="true"></i>
+              <i class="handle br" aria-hidden="true"></i>
+            </div>
+            <figcaption class="frame-caption">Lenalyn Dacuma &nbsp;360 × 450</figcaption>
+          </figure>
+
+          <div class="hero-text hero-animate" data-delay="1">
+            <p class="hero-kicker">
+              Computer Technology Student <span aria-hidden="true">·</span> Bulacan State University <span aria-hidden="true">·</span> Class of 2027
+            </p>
+            <h1 id="hero-title">Lenalyn M. Dacuma</h1>
+            <p class="hero-intro">
+              Hi, I'm Lenalyn! A Computer Technology student exploring the world of web development, UI/UX design, and application development.
+            </p>
+
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#projects">Explore My Projects</a>
+              <a class="btn btn-ghost" href="#contact">Contact Me</a>
+            </div>
+
+            <div class="hero-social-row">
+              <ul class="channels" aria-label="External profiles and resume">
+                <li>
+                  <a
+                    href="https://github.com/lenadacuma"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.linkedin.com/in/lenalyn-dacuma-a6450b441/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    LinkedIn
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/assets/aistudio/Lenalyn_Dacuma_CV_d7d48a90.pdf"
+                    download="Lenalyn_Dacuma_CV.pdf"
+                  >
+                    Download CV
+                  </a>
+                </li>
+              </ul>
+
+              <div class="hero-utilities">
+                <button
+                  type="button"
+                  class="cmd-trigger"
+                  id="cmd-open-btn"
+                  aria-haspopup="dialog"
+                  aria-controls="command-palette"
+                  aria-label="Open quick jump command palette"
+                >
+                  <span>Quick Jump</span>
+                  <kbd>Ctrl K</kbd>
+                </button>
+
+                <button
+                  type="button"
+                  class="btn-share"
+                  id="share-portfolio-btn"
+                  aria-label="Copy portfolio link"
+                >
+                  Copy Link
+                </button>
+
+                <div class="theme-switch" role="group" aria-label="Color theme">
+                  <button
+                    type="button"
+                    class="theme-btn is-active"
+                    data-theme-option="lavender"
+                    aria-pressed="true"
+                  >
+                    Lavender
+                  </button>
+                  <button
+                    type="button"
+                    class="theme-btn"
+                    data-theme-option="dark"
+                    aria-pressed="false"
+                  >
+                    Dark
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <ul class="milestone-strip hero-animate" data-delay="1" aria-label="Academic and portfolio highlights">
+            <li class="milestone-item">
+              <span class="milestone-title">Bulacan State Univ.</span>
+              <span class="milestone-sub">BIT · Computer Technology</span>
+            </li>
+            <li class="milestone-item">
+              <span class="milestone-title">Dean's Lister</span>
+              <span class="milestone-sub">2nd Year &amp; 3rd Year</span>
+            </li>
+            <li class="milestone-item">
+              <span class="milestone-title tabular">3 Featured Projects</span>
+              <span class="milestone-sub">Android, Web &amp; Python</span>
+            </li>
+            <li class="milestone-item">
+              <span class="milestone-title tabular">5 Figma Designs</span>
+              <span class="milestone-sub">UI/UX &amp; App Redesigns</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- EDITORIAL MARQUEE RIBBON -->
+      <div class="marquee-band" aria-label="Core areas of study and work">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Web Development</span>
+            <span class="marquee-star" aria-hidden="true">✦</span>
+            <span>UI/UX Design</span>
+            <span class="marquee-star" aria-hidden="true">✦</span>
+            <span>Android Applications</span>
+            <span class="marquee-star" aria-hidden="true">✦</span>
+            <span>Figma Wireframes</span>
+            <span class="marquee-star" aria-hidden="true">✦</span>
+            <span>Computer Technology</span>
+            <span class="marquee-star" aria-hidden="true">✦</span>
+            <span>Bulacan State University</span>
+            <span class="marquee-star" aria-hidden="true">✦</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>Web Development</span>
+            <span class="marquee-star">✦</span>
+            <span>UI/UX Design</span>
+            <span class="marquee-star">✦</span>
+            <span>Android Applications</span>
+            <span class="marquee-star">✦</span>
+            <span>Figma Wireframes</span>
+            <span class="marquee-star">✦</span>
+            <span>Computer Technology</span>
+            <span class="marquee-star">✦</span>
+            <span>Bulacan State University</span>
+            <span class="marquee-star">✦</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- B. ABOUT ME -->
+      <section id="about" class="section" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="reveal">
+            <h2 id="about-title">About me</h2>
+            <p class="lead">
+              I'm a fourth-year Bachelor of Industrial Technology student majoring in Computer Technology at Bulacan State University, with an expected graduation in 2027. I enjoy the intersection where thoughtful visual design meets practical software—turning ideas into interfaces and applications that feel simple and approachable to use.
+            </p>
+            <p class="about-body">
+              Throughout college, I've built hands-on experience creating website layouts, wireframing mobile apps in Figma, and developing student projects like our offline Android learning app for kindergarten pupils and our group weather web application. Every project is a chance for me to keep learning, sharpen my problem-solving, and grow as a builder and designer.
+            </p>
+            <h3>What I focus on</h3>
+            <ul class="checklist">
+              <li>Designing clean, user-friendly interfaces and prototypes in Figma</li>
+              <li>Building responsive front-end pages with HTML, CSS, and JavaScript</li>
+              <li>Developing academic Android and collaborative software projects</li>
+            </ul>
+            <div class="currently-exploring">
+              <span class="exploring-label">Currently Exploring</span>
+              <p>
+                Interactive front-end JavaScript <span aria-hidden="true">·</span> Clean UI/UX prototyping <span aria-hidden="true">·</span> Preparing for 2027 graduation
+              </p>
+            </div>
+          </div>
+
+          <aside class="panel reveal" aria-label="Academic background">
+            <h3>Academic background</h3>
+            <p class="panel-school">Bulacan State University</p>
+            <p class="panel-title">
+              Bachelor of Industrial Technology<br />
+              Major in Computer Technology
+            </p>
+            <dl class="academic-facts">
+              <div>
+                <dt>Year level</dt>
+                <dd>4th Year Student</dd>
+              </div>
+              <div>
+                <dt>Expected graduation</dt>
+                <dd class="tabular">2027</dd>
+              </div>
+              <div>
+                <dt>Academic recognition</dt>
+                <dd>Dean's Lister (2nd &amp; 3rd Year)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- C. TECHNICAL SKILLS -->
+      <section id="skills" class="section section-alt" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 id="skills-title">Technical skills</h2>
+            <p class="section-sub">
+              Skills I've practiced across coursework, design activities, and personal projects. Select a category to focus.
+            </p>
+          </div>
+
+          <div class="skill-filters reveal" role="tablist" aria-label="Filter skill categories">
+            <button type="button" class="filter-btn is-active" data-skill-filter="all" role="tab" aria-selected="true">
+              All Categories
+            </button>
+            <button type="button" class="filter-btn" data-skill-filter="web-design" role="tab" aria-selected="false">
+              Web &amp; Design
+            </button>
+            <button type="button" class="filter-btn" data-skill-filter="programming" role="tab" aria-selected="false">
+              Programming
+            </button>
+            <button type="button" class="filter-btn" data-skill-filter="hardware" role="tab" aria-selected="false">
+              Hardware &amp; Electronics
+            </button>
+            <button type="button" class="filter-btn" data-skill-filter="tools" role="tab" aria-selected="false">
+              Tools
+            </button>
+            <button type="button" class="filter-btn" data-skill-filter="soft" role="tab" aria-selected="false">
+              Soft Skills
+            </button>
+          </div>
+
+          <div class="skills-grid" id="skills-grid">
+            <article class="skill-group reveal" data-skill-category="web-design">
+              <div class="skill-group-head">
+                <h3>Web and Design</h3>
+                <span class="skill-count tabular">3 skills</span>
+              </div>
+              <p class="skill-summary">Structuring clean web pages, responsive layouts, and UI wireframes.</p>
+              <ul class="skill-items">
+                <li><button type="button" class="skill-chip" data-skill="HTML">HTML</button></li>
+                <li><button type="button" class="skill-chip" data-skill="CSS">CSS</button></li>
+                <li><button type="button" class="skill-chip" data-skill="Figma">Figma</button></li>
+              </ul>
+            </article>
+
+            <article class="skill-group reveal" data-skill-category="programming">
+              <div class="skill-group-head">
+                <h3>Programming</h3>
+                <span class="skill-count tabular">3 skills</span>
+              </div>
+              <p class="skill-summary">Foundational coding, mobile app logic, and database queries.</p>
+              <ul class="skill-items">
+                <li><button type="button" class="skill-chip" data-skill="C++">C++</button></li>
+                <li><button type="button" class="skill-chip" data-skill="Kotlin">Kotlin</button></li>
+                <li><button type="button" class="skill-chip" data-skill="SQL">SQL</button></li>
+              </ul>
+            </article>
+
+            <article class="skill-group reveal" data-skill-category="hardware">
+              <div class="skill-group-head">
+                <h3>Hardware and Electronics</h3>
+                <span class="skill-count tabular">2 skills</span>
+              </div>
+              <p class="skill-summary">Microcontroller coursework and practical computer diagnostics.</p>
+              <ul class="skill-items">
+                <li><button type="button" class="skill-chip" data-skill="Arduino / ESP32">Arduino / ESP32</button></li>
+                <li><button type="button" class="skill-chip" data-skill="Troubleshooting">Basic Computer Hardware and Software Troubleshooting</button></li>
+              </ul>
+            </article>
+
+            <article class="skill-group reveal" data-skill-category="tools">
+              <div class="skill-group-head">
+                <h3>Tools</h3>
+                <span class="skill-count tabular">3 skills</span>
+              </div>
+              <p class="skill-summary">Daily environments for development, database handling, and documentation.</p>
+              <ul class="skill-items">
+                <li><button type="button" class="skill-chip" data-skill="Android Studio">Android Studio</button></li>
+                <li><button type="button" class="skill-chip" data-skill="Microsoft Office">Microsoft Office</button></li>
+                <li><button type="button" class="skill-chip" data-skill="phpMyAdmin">phpMyAdmin</button></li>
+              </ul>
+            </article>
+
+            <article class="skill-group skill-group-wide reveal" data-skill-category="soft">
+              <div class="skill-group-head">
+                <h3>Soft Skills</h3>
+                <span class="skill-count tabular">4 skills</span>
+              </div>
+              <p class="skill-summary">Collaboration habits strengthened through group projects, work immersion, and SPES.</p>
+              <ul class="skill-items">
+                <li><button type="button" class="skill-chip" data-skill="Communication">Communication</button></li>
+                <li><button type="button" class="skill-chip" data-skill="Teamwork">Teamwork</button></li>
+                <li><button type="button" class="skill-chip" data-skill="Organization">Organization</button></li>
+                <li><button type="button" class="skill-chip" data-skill="Time Management">Time Management</button></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="skill-inspector reveal" id="skill-inspector" aria-live="polite">
+            <span class="skill-inspector-label">Skill Context</span>
+            <p id="skill-inspector-text">
+              Click any skill above to see how I've practiced it in coursework, projects, or certifications.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-star"></span>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- D. FEATURED PROJECTS -->
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-header section-header-center reveal">
+            <h2 id="projects-title">Featured projects</h2>
+            <p class="section-sub">
+              Click any project card to explore my role, features, challenges, and available links.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project reveal" data-project-id="learnhive">
+              <div class="project-media">
+                <img
+                  src="/assets/img/projects/project1.png"
+                  alt="Preview of LearnHive customizable Android learning application"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="img-fallback-title">LearnHive</span>
+                  <span class="img-fallback-sub">Android Application</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="project-kicker">UI Designer &amp; Android Developer <span aria-hidden="true">·</span> Capstone</p>
+                <h3>LearnHive</h3>
+                <p class="project-desc">
+                  A customizable native Android offline learning application developed for kindergarten pupils at Malolos Christian School to improve engagement and foundational skills.
+                </p>
+                <p class="project-stack">Kotlin <span aria-hidden="true">·</span> Android Studio <span aria-hidden="true">·</span> Figma</p>
+                <div class="project-actions">
+                  <button type="button" class="btn-card" data-open-project="learnhive">
+                    View Project Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project reveal" data-project-id="weathertracker">
+              <div class="project-media">
+                <img
+                  src="/assets/img/projects/project2.png"
+                  alt="Preview of WeatherTracker web application interface"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="img-fallback-title">WeatherTracker</span>
+                  <span class="img-fallback-sub">Web Application</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="project-kicker">Group Member &amp; Web Developer <span aria-hidden="true">·</span> CP4 Final Project</p>
+                <h3>WeatherTracker</h3>
+                <p class="project-desc">
+                  A group-developed weather application for Computer Programming 4 providing weather data, heat index safety advice, flood warnings, air quality, and a five-day forecast.
+                </p>
+                <p class="project-stack">Python <span aria-hidden="true">·</span> Streamlit <span aria-hidden="true">·</span> OpenWeather API <span aria-hidden="true">·</span> Plotly <span aria-hidden="true">·</span> pandas</p>
+                <div class="project-actions">
+                  <button type="button" class="btn-card" data-open-project="weathertracker">
+                    View Project Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project reveal" data-project-id="offgrid">
+              <div class="project-media">
+                <img
+                  src="/assets/img/projects/project3.png"
+                  alt="Preview of Offgrid photobooth website"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="img-fallback-title">Offgrid</span>
+                  <span class="img-fallback-sub">Photobooth Website</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="project-kicker">Web Developer <span aria-hidden="true">·</span> Personal Web Build</p>
+                <h3>Offgrid Photobooth</h3>
+                <p class="project-desc">
+                  A simple photobooth website developed using HTML and CSS and published online, demonstrating my experience taking a project from code to a live site.
+                </p>
+                <p class="project-stack">HTML <span aria-hidden="true">·</span> CSS <span aria-hidden="true">·</span> Vercel</p>
+                <div class="project-actions">
+                  <button type="button" class="btn-card" data-open-project="offgrid">
+                    View Project Details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. FIGMA DESIGN PORTFOLIO -->
+      <section id="designs" class="section section-alt" aria-labelledby="designs-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 id="designs-title">Figma design portfolio</h2>
+            <p class="section-sub">
+              Academic wireframes, interface systems, and app redesign exercises created in Figma. Select any card to view design details.
+            </p>
+          </div>
+
+          <div class="design-filters reveal" role="tablist" aria-label="Filter Figma designs">
+            <button type="button" class="filter-btn is-active" data-design-filter="all" role="tab" aria-selected="true">
+              All Designs (5)
+            </button>
+            <button type="button" class="filter-btn" data-design-filter="web-system" role="tab" aria-selected="false">
+              Web &amp; System UI
+            </button>
+            <button type="button" class="filter-btn" data-design-filter="mobile" role="tab" aria-selected="false">
+              Mobile UI &amp; Redesigns
+            </button>
+          </div>
+
+          <div class="designs-grid">
+            <article class="design-card reveal" data-design-id="bulsu-redesign" data-design-category="web-system">
+              <div class="design-preview design-preview-wireframe" aria-label="Wireframe preview placeholder for BULSU Site Redesign">
+                <div class="artboard-chrome">
+                  <span class="artboard-label">Desktop · 1440</span>
+                  <span class="artboard-tag">Preview Placeholder</span>
+                </div>
+                <div class="wireframe-artboard">
+                  <div class="wf-nav">
+                    <span class="wf-logo"></span>
+                    <span class="wf-links"><i></i><i></i><i></i></span>
+                  </div>
+                  <div class="wf-hero">
+                    <div class="wf-block wf-wide">
+                      <span class="wf-line lg"></span>
+                      <span class="wf-line md"></span>
+                      <span class="wf-pill-btn"></span>
+                    </div>
+                    <div class="wf-block wf-narrow"></div>
+                  </div>
+                  <div class="wf-row">
+                    <div class="wf-box"></div>
+                    <div class="wf-box"></div>
+                    <div class="wf-box"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="design-body">
+                <p class="design-kicker">IIDD Activity <span aria-hidden="true">·</span> Web Redesign</p>
+                <h3>BULSU Site Redesign</h3>
+                <p>Redesigned the Bulacan State University website to give it a cleaner structure and a more user-friendly navigation flow.</p>
+                <button type="button" class="btn-card" data-open-design="bulsu-redesign">
+                  View Design
+                </button>
+              </div>
+            </article>
+
+            <article class="design-card reveal" data-design-id="learnhive-figma" data-design-category="mobile">
+              <div class="design-preview">
+                <img
+                  src="/assets/img/projects/project1.png"
+                  alt="LearnHive Figma wireframes and Android interface screens"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="img-fallback-title">LearnHive</span>
+                  <span class="img-fallback-sub">Figma Wireframe</span>
+                </div>
+              </div>
+              <div class="design-body">
+                <p class="design-kicker">Capstone Wireframe <span aria-hidden="true">·</span> Mobile UI</p>
+                <h3>LearnHive</h3>
+                <p>Wireframe and screen layout of our capstone project, a customizable offline Android learning app for kindergarten pupils.</p>
+                <button type="button" class="btn-card" data-open-design="learnhive-figma">
+                  View Design
+                </button>
+              </div>
+            </article>
+
+            <article class="design-card reveal" data-design-id="iidd-final" data-design-category="web-system">
+              <div class="design-preview design-preview-wireframe" aria-label="Wireframe preview placeholder for IIDD Final Project">
+                <div class="artboard-chrome">
+                  <span class="artboard-label">Lab System · UI</span>
+                  <span class="artboard-tag">Preview Placeholder</span>
+                </div>
+                <div class="wireframe-artboard">
+                  <div class="wf-split">
+                    <div class="wf-sidebar">
+                      <span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="wf-main">
+                      <div class="wf-bar"></div>
+                      <div class="wf-row">
+                        <div class="wf-box"></div>
+                        <div class="wf-box wf-box-alt"></div>
+                      </div>
+                      <div class="wf-table">
+                        <span></span><span></span><span></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="design-body">
+                <p class="design-kicker">IIDD 1 Final Project <span aria-hidden="true">·</span> System UI</p>
+                <h3>IIDD Final Project</h3>
+                <p>Designed an organized user interface for a computer laboratory management system as the final project for IIDD 1.</p>
+                <button type="button" class="btn-card" data-open-design="iidd-final">
+                  View Design
+                </button>
+              </div>
+            </article>
+
+            <article class="design-card reveal" data-design-id="iidd-activity" data-design-category="mobile">
+              <div class="design-preview design-preview-wireframe" aria-label="Wireframe preview placeholder for IIDD Activity">
+                <div class="artboard-chrome">
+                  <span class="artboard-label">Mobile · 390</span>
+                  <span class="artboard-tag">Preview Placeholder</span>
+                </div>
+                <div class="wireframe-artboard wf-mobile-frame">
+                  <div class="wf-phone">
+                    <div class="wf-bar"></div>
+                    <div class="wf-stories">
+                      <span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="wf-feed-card"></div>
+                    <div class="wf-bar wf-bar-bottom"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="design-body">
+                <p class="design-kicker">IIDD 1 Activity <span aria-hidden="true">·</span> App Redesign</p>
+                <h3>IIDD Activity</h3>
+                <p>My first mobile app redesign—a fresh take on the Instagram app interface completed as an activity for IIDD 1.</p>
+                <button type="button" class="btn-card" data-open-design="iidd-activity">
+                  View Design
+                </button>
+              </div>
+            </article>
+
+            <article class="design-card reveal" data-design-id="iidd2-activity1" data-design-category="mobile">
+              <div class="design-preview design-preview-wireframe" aria-label="Wireframe preview placeholder for IIDD II Activity 1">
+                <div class="artboard-chrome">
+                  <span class="artboard-label">Mobile · v2</span>
+                  <span class="artboard-tag">Preview Placeholder</span>
+                </div>
+                <div class="wireframe-artboard wf-mobile-frame">
+                  <div class="wf-phone">
+                    <div class="wf-bar"></div>
+                    <div class="wf-feed-card wf-feed-accent"></div>
+                    <div class="wf-row wf-row-compact">
+                      <div class="wf-box"></div>
+                      <div class="wf-box wf-box-alt"></div>
+                    </div>
+                    <div class="wf-bar wf-bar-bottom"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="design-body">
+                <p class="design-kicker">IIDD II Activity 1 <span aria-hidden="true">·</span> App Redesign</p>
+                <h3>IIDD II Activity 1</h3>
+                <p>Redesigned another application for IIDD II, building directly on the spacing and layout lessons from my first redesign.</p>
+                <button type="button" class="btn-card" data-open-design="iidd2-activity1">
+                  View Design
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-star"></span>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- F. EXPERIENCE & G. CERTIFICATIONS -->
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <div class="container experience-cert-grid">
+          <div class="experience-column reveal">
+            <h2 id="experience-title">Experience</h2>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <div class="timeline-head">
+                  <div>
+                    <h3>Service Crew</h3>
+                    <p class="timeline-org">McDonald's <span aria-hidden="true">·</span> Special Program for the Employment of Students (SPES)</p>
+                  </div>
+                  <span class="timeline-year tabular">2026</span>
+                </div>
+                <ul class="timeline-details">
+                  <li>Maintained a clean and sanitized dining area by promptly bussing tables, sweeping, and mopping floors to ensure a pleasant customer experience.</li>
+                  <li>Prepared food ingredients according to quality and safety standards.</li>
+                </ul>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-head">
+                  <div>
+                    <h3>Data Encoder</h3>
+                    <p class="timeline-org">Municipal Agriculture Office <span aria-hidden="true">·</span> Work Immersion</p>
+                  </div>
+                  <span class="timeline-year tabular">2023</span>
+                </div>
+                <ul class="timeline-details">
+                  <li>Accurately encoded farmers' names and voucher details into the system.</li>
+                  <li>Ensured data integrity and completeness for proper record-keeping.</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+
+          <div id="certifications" class="certifications-column reveal" aria-labelledby="certifications-title">
+            <h2 id="certifications-title">Certifications</h2>
+            <ul class="cert-list">
+              <li class="cert-card">
+                <div class="cert-info">
+                  <h3>SQL Intermediate</h3>
+                  <p>Sololearn</p>
+                </div>
+                <span class="cert-date tabular">October 2025</span>
+              </li>
+
+              <li class="cert-card">
+                <div class="cert-info">
+                  <h3>Introduction to SQL</h3>
+                  <p>Sololearn</p>
+                </div>
+                <span class="cert-date tabular">August 2025</span>
+              </li>
+
+              <li class="cert-card">
+                <div class="cert-info">
+                  <h3>Introduction to C++</h3>
+                  <p>Sololearn</p>
+                </div>
+                <span class="cert-date tabular">March 2025</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- H. CONTACT -->
+      <section id="contact" class="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="contact-grid reveal">
+            <div class="contact-lead">
+              <h2 id="contact-title">Let's connect and create something together.</h2>
+              <p class="contact-copy">
+                Whether you want to talk about web development, UI/UX design, student collaborations, or future opportunities, I'd love to hear from you.
+              </p>
+
+              <ul class="contact-list">
+                <li>
+                  <span>Email</span>
+                  <a href="mailto:lenadacuma1829@gmail.com">lenadacuma1829@gmail.com</a>
+                </li>
+                <li>
+                  <span>GitHub</span>
+                  <a
+                    href="https://github.com/lenadacuma"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    github.com/lenadacuma
+                  </a>
+                </li>
+                <li>
+                  <span>LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/lenalyn-dacuma-a6450b441/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Lenalyn Dacuma
+                  </a>
+                </li>
+                <li>
+                  <span>University</span>
+                  Bulacan State University, College of Industrial Technology
+                </li>
+              </ul>
+
+              <div class="contact-cta-group">
+                <a
+                  class="btn btn-accent"
+                  href="mailto:lenadacuma1829@gmail.com?subject=Hello%20Lenalyn!"
+                >
+                  Open Email App
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-ghost"
+                  id="copy-email-btn"
+                  data-email="lenadacuma1829@gmail.com"
+                >
+                  Copy Email
+                </button>
+              </div>
+              <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+            </div>
+
+            <form
+              class="contact-form"
+              id="contact-form"
+              novalidate
+              aria-label="Send a quick message to Lenalyn"
+            >
+              <div class="form-head">
+                <h3>Send a quick message</h3>
+                <p>Fill out the form below to prepare and send a message directly to my inbox.</p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-name">Your Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="e.g. Alex Santos"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">Your Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Share a project idea, question, or opportunity..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="contact-submit-btn">
+                  Send Message
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-ghost"
+                  id="copy-message-btn"
+                  hidden
+                >
+                  Copy Message Text
+                </button>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p>© 2026 Lenalyn M. Dacuma. All Rights Reserved.</p>
+          <p class="footer-sub">Bachelor of Industrial Technology – Computer Technology, Bulacan State University</p>
+        </div>
+        <div class="footer-actions">
+          <button
+            type="button"
+            class="btn-share"
+            id="footer-share-btn"
+            aria-label="Copy portfolio link"
+          >
+            Copy Link
+          </button>
+          <button
+            type="button"
+            class="cmd-trigger"
+            id="footer-cmd-btn"
+            aria-haspopup="dialog"
+            aria-controls="command-palette"
+          >
+            <span>Quick Jump</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+          <div class="theme-switch theme-switch-compact" role="group" aria-label="Color theme">
+            <button
+              type="button"
+              class="theme-btn is-active"
+              data-theme-option="lavender"
+              aria-pressed="true"
+            >
+              Lavender
+            </button>
+            <button
+              type="button"
+              class="theme-btn"
+              data-theme-option="dark"
+              aria-pressed="false"
+            >
+              Dark
+            </button>
+          </div>
+          <a class="footer-top-link" href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- FLOATING BACK TO TOP -->
+    <button
+      type="button"
+      id="back-to-top"
+      class="back-to-top"
+      aria-label="Back to top"
+    >
+      ↑ Top
+    </button>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- CURSOR-STYLE QUICK JUMP COMMAND PALETTE -->
+    <div
+      class="cmd-backdrop"
+      id="command-palette"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cmd-label"
+      hidden
+    >
+      <div class="cmd-dialog">
+        <div class="cmd-input-row">
+          <label id="cmd-label" class="sr-only" for="cmd-input">Quick jump search</label>
+          <input
+            type="text"
+            id="cmd-input"
+            class="cmd-input"
+            placeholder="Jump to a section, project, Figma design, or action..."
+            autocomplete="off"
+          />
+          <button type="button" class="cmd-esc" id="cmd-close" aria-label="Close quick jump">
+            Esc
+          </button>
+        </div>
+        <ul class="cmd-results" id="cmd-results" role="listbox" aria-label="Quick jump commands"></ul>
+      </div>
+    </div>
+
+    <!-- ACCESSIBLE PROJECT / DESIGN DETAIL MODAL -->
+    <div
+      class="modal-backdrop"
+      id="detail-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-dialog" id="modal-dialog" tabindex="-1">
+        <div class="modal-header">
+          <div>
+            <p class="modal-kicker" id="modal-kicker"></p>
+            <h2 class="modal-title" id="modal-title"></h2>
+          </div>
+          <div class="modal-header-actions">
+            <div class="modal-nav-group" id="modal-nav-group">
+              <button
+                type="button"
+                class="modal-nav-btn"
+                id="modal-prev"
+                aria-label="Previous item"
+              >
+                ←
+              </button>
+              <span class="modal-counter tabular" id="modal-counter"></span>
+              <button
+                type="button"
+                class="modal-nav-btn"
+                id="modal-next"
+                aria-label="Next item"
+              >
+                →
+              </button>
+            </div>
+            <button
+              type="button"
+              class="modal-close"
+              id="modal-close"
+              aria-label="Close modal"
+            >
+              ✕
+            </button>
+          </div>
+        </div>
+
+        <div class="modal-body" id="modal-body">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>
