@@ -1534,4 +1534,116 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
   });
+
+  // 11. Custom Desktop Pointer Cursor
+  const cursorRing = document.getElementById("custom-cursor-ring");
+  const cursorDot = document.getElementById("custom-cursor-dot");
+  const finePointer = window.matchMedia("(pointer: fine) and (hover: hover)").matches;
+
+  if (cursorRing && cursorDot && finePointer && !prefersReduced) {
+    document.body.classList.add("has-custom-cursor");
+
+    let targetX = -100;
+    let targetY = -100;
+    let ringX = -100;
+    let ringY = -100;
+    let currentScale = 1;
+    let targetScale = 1;
+    let isPressed = false;
+    let isVisible = false;
+    let cursorRaf = null;
+
+    const updateCursorFrame = () => {
+      ringX += (targetX - ringX) * 0.22;
+      ringY += (targetY - ringY) * 0.22;
+      const desiredScale = isPressed ? targetScale * 0.84 : targetScale;
+      currentScale += (desiredScale - currentScale) * 0.24;
+
+      cursorRing.style.transform = `translate3d(${ringX}px, ${ringY}px, 0) scale(${currentScale.toFixed(3)})`;
+
+      const settled =
+        Math.abs(targetX - ringX) < 0.2 &&
+        Math.abs(targetY - ringY) < 0.2 &&
+        Math.abs(desiredScale - currentScale) < 0.005;
+
+      if (settled) {
+        cursorRaf = null;
+      } else {
+        cursorRaf = window.requestAnimationFrame(updateCursorFrame);
+      }
+    };
+
+    const scheduleCursorLoop = () => {
+      if (!cursorRaf) {
+        cursorRaf = window.requestAnimationFrame(updateCursorFrame);
+      }
+    };
+
+    document.addEventListener(
+      "pointermove",
+      (event) => {
+        if (event.pointerType && event.pointerType !== "mouse" && event.pointerType !== "pen") {
+          return;
+        }
+        targetX = event.clientX;
+        targetY = event.clientY;
+
+        if (!isVisible) {
+          ringX = targetX;
+          ringY = targetY;
+          isVisible = true;
+          cursorRing.classList.add("is-visible");
+          cursorDot.classList.add("is-visible");
+        }
+
+        cursorDot.style.transform = `translate3d(${targetX}px, ${targetY}px, 0) rotate(45deg)`;
+
+        const el = event.target instanceof Element ? event.target : null;
+        const onInput = Boolean(el && el.closest("input, textarea, select"));
+        const onAction = Boolean(
+          el && el.closest("a, button, [role='tab'], .skill-chip, .cmd-item")
+        );
+        const onCard = Boolean(el && el.closest(".project, .design-card, .frame"));
+
+        cursorRing.classList.toggle("is-input", onInput);
+        cursorDot.classList.toggle("is-input", onInput);
+        cursorRing.classList.toggle("is-hover", onAction);
+        cursorDot.classList.toggle("is-hover", onAction || onCard);
+        cursorRing.classList.toggle("is-card", !onAction && onCard);
+
+        if (onAction) {
+          targetScale = 1.32;
+        } else if (onCard) {
+          targetScale = 1.48;
+        } else {
+          targetScale = 1;
+        }
+
+        scheduleCursorLoop();
+      },
+      { passive: true }
+    );
+
+    document.addEventListener("pointerdown", () => {
+      isPressed = true;
+      scheduleCursorLoop();
+    });
+
+    document.addEventListener("pointerup", () => {
+      isPressed = false;
+      scheduleCursorLoop();
+    });
+
+    document.documentElement.addEventListener("mouseleave", () => {
+      isVisible = false;
+      cursorRing.classList.remove("is-visible");
+      cursorDot.classList.remove("is-visible");
+    });
+
+    window.addEventListener("blur", () => {
+      isVisible = false;
+      cursorRing.classList.remove("is-visible");
+      cursorDot.classList.remove("is-visible");
+    });
+  }
 });
